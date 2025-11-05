@@ -14,6 +14,10 @@
 
 ---
 
+<a href="https://glama.ai/mcp/servers/@apoojary94/mcp_hackathon">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@apoojary94/mcp_hackathon/badge" alt="FastDemo Server MCP server" />
+</a>
+
 ## Overview
 
 A FastMCP server with comprehensive hackathon overview resources and reusable starter prompts. Clone, install dependencies or build the Docker image, and you have an MCP server that Cursor can load immediately.
